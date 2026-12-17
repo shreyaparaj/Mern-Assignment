@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DKTE Society's Textile & Engineering Institute</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #f4f7fb;
+      color: #333;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* Custom DKTE Brand Colors */
+    .bg-dkte-navy {
+      background-color: #123254 !important;
+    }
+    .text-dkte-navy {
+      color: #123254 !important;
+    }
+    .btn-dkte-navy {
+      background-color: #123254;
+      color: #ffffff;
+      border: none;
+    }
+    .btn-dkte-navy:hover {
+      background-color: #1b4673;
+      color: #ffffff;
+    }
+    .btn-dkte-yellow {
+      background-color: #f8c146;
+      color: #123254;
+      font-weight: 700;
+    }
+    .btn-dkte-yellow:hover {
+      background-color: #e5ae35;
+      color: #123254;
+    }
+
+    /* Circular Logo Styling */
+    .logo-img {
+      width: 46px;
+      height: 46px;
+      object-fit: contain;
+      background-color: #ffffff;
+      padding: 3px;
+      border: 2px solid #f8c146;
+    }
+
+    /* Hero Section with dkte.jpg Background */
+    .hero-section {
+      background: linear-gradient(rgba(18, 50, 84, 0.65), rgba(18, 50, 84, 0.65)),
+                  url('dkte.jpg') center/cover no-repeat;
+      min-height: 390px;
+    }
+
+    /* Courses Section & Card Bottom Gold Border */
+    .courses-section {
+      background-color: #f8fafc;
+    }
+    .course-card {
+      border-bottom: 3px solid #f8c146 !important;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .course-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1) !important;
+    }
+
+    /* Admission Section Background */
+    .admission-section {
+      background-color: #eaf0f6;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dkte-navy sticky-top py-2 shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-3" href="#home">
+        <img src="logo.png" alt="DKTE Logo" class="rounded-circle logo-img" />
+        <div>
+          <span class="fw-bold d-block lh-sm" style="font-size: 1.1rem;">DKTE Society's Textile &amp; Engineering Institute</span>
+          <small class="d-block" style="font-size: 0.72rem; color: #dce6f1;">
+            Empowering Careers Through Engineering &amp; Innovation
+          </small>
+        </div>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav gap-lg-3">
+          <li class="nav-item"><a class="nav-link text-white fw-medium" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-white fw-medium" href="#courses">Courses</a></li>
+          <li class="nav-item"><a class="nav-link text-white fw-medium" href="#admission">Admission</a></li>
+          <li class="nav-item"><a class="nav-link text-white fw-medium" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Welcome / Hero Section -->
+  <section id="home" class="hero-section d-flex flex-column justify-content-center align-items-center text-center text-white px-3 py-5">
+    <div class="container">
+      <h2 class="display-6 fw-bold mb-3" style="text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);">Welcome to DKTE College</h2>
+      <p class="mx-auto mb-4" style="max-width: 650px; color: #f0f4f8;">
+        Build your future with quality education, expert faculty, industry-oriented
+        training and excellent career opportunities.
+      </p>
+      <a href="#admission" class="btn btn-dkte-yellow px-4 py-2">Apply for Admission</a>
+    </div>
+  </section>
+
+  <!-- Courses Section -->
+  <section id="courses" class="courses-section py-5">
+    <div class="container py-2 text-center">
+      <h2 class="fw-bold text-dkte-navy mb-1">Our Courses</h2>
+      <p class="text-muted small mb-5">Explore our popular undergraduate and postgraduate programs.</p>
+
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm p-4 course-card">
+            <div class="fs-1 mb-2">💻</div>
+            <h5 class="fw-bold text-dkte-navy mb-2">Computer Science &amp; Engg.</h5>
+            <p class="text-muted small mb-0">
+              Industry-focused program covering software development, data structures,
+              cloud computing, and modern engineering practices.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm p-4 course-card">
+            <div class="fs-1 mb-2">🧵</div>
+            <h5 class="fw-bold text-dkte-navy mb-2">Textile Technology</h5>
+            <p class="text-muted small mb-0">
+              Flagship program blending textile manufacturing, technical textiles,
+              and hands-on laboratory training for global careers.
+            </p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm p-4 course-card">
+            <div class="fs-1 mb-2">⚙️</div>
+            <h5 class="fw-bold text-dkte-navy mb-2">Mechanical Engineering</h5>
+            <p class="text-muted small mb-0">
+              Comprehensive training in thermal systems, CAD/CAM design, robotics,
+              and manufacturing engineering with practical workshops.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Admission Enquiry Form -->
+  <section id="admission" class="admission-section py-5">
+    <div class="container py-2">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold text-dkte-navy mb-1">Admission Enquiry</h2>
+        <p class="text-muted small">Fill out the form below to enquire about admissions.</p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+          <div class="card border-0 shadow-sm p-4 p-md-5 rounded-3">
+            <form id="enquiryForm">
+              <div class="mb-3">
+                <label for="name" class="form-label fw-bold small text-dkte-navy">Full Name</label>
+                <input type="text" class="form-control" id="name" placeholder="Enter your full name" required />
+              </div>
+
+              <div class="mb-3">
+                <label for="email" class="form-label fw-bold small text-dkte-navy">Email Address</label>
+                <input type="email" class="form-control" id="email" placeholder="Enter your email" required />
+              </div>
+
+              <div class="mb-3">
+                <label for="phone" class="form-label fw-bold small text-dkte-navy">Phone Number</label>
+                <input type="tel" class="form-control" id="phone" placeholder="Enter your phone number" required />
+              </div>
+
+              <div class="mb-3">
+                <label for="course" class="form-label fw-bold small text-dkte-navy">Select Course</label>
+                <select class="form-select" id="course" required>
+                  <option value="">-- Select a Course --</option>
+                  <option value="B.Tech Computer Science & Engineering">B.Tech Computer Science &amp; Engineering</option>
+                  <option value="B.Tech Textile Technology">B.Tech Textile Technology</option>
+                  <option value="B.Tech Mechanical Engineering">B.Tech Mechanical Engineering</option>
+                  <option value="B.Tech Electronics & Telecommunication">B.Tech Electronics &amp; Telecommunication</option>
+                  <option value="B.Tech AI & Data Science">B.Tech AI &amp; Data Science</option>
+                  <option value="MBA / M.Tech">MBA / M.Tech</option>
+                </select>
+              </div>
+
+              <div class="mb-4">
+                <label for="address" class="form-label fw-bold small text-dkte-navy">Address</label>
+                <textarea class="form-control" id="address" rows="3" placeholder="Enter your address" required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-dkte-navy w-100 py-2 fw-bold">Submit Enquiry</button>
+
+              <div class="alert alert-success mt-3 mb-0 text-center small" id="successMsg" style="display: none;">
+                Thank you! Your admission enquiry has been submitted successfully.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="bg-dkte-navy text-white text-center pt-5 pb-3">
+    <div class="container">
+      <h5 class="fw-bold mb-2">DKTE Society's Textile &amp; Engineering Institute</h5>
+      <p class="small mb-1" style="color: #dce6f1;">Address: Rajwada, Ichalkaranji, Maharashtra, India</p>
+      <p class="small mb-1" style="color: #dce6f1;">Email: info@dktes.com</p>
+      <p class="small mb-4" style="color: #dce6f1;">Phone: +91 230 242 1300</p>
+
+      <hr class="border-light opacity-25" />
+
+      <p class="small mb-0 pt-2" style="color: #b8c7d9;">
+        &copy; 2026 DKTE Society's Textile &amp; Engineering Institute. All Rights Reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://jsdelivr.net"></script>
+  <script>
+    document.getElementById('enquiryForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      document.getElementById('successMsg').style.display = 'block';
+      this.reset();
+    });
+  </script>
+</body>
+</html>
