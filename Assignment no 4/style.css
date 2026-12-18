@@ -1,0 +1,91 @@
+/* Smooth scrolling and global typography */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f4f7fb;
+  color: #333333;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Custom DKTE Brand Colors */
+.bg-dkte-navy {
+  background-color: #123254 !important;
+}
+
+.text-dkte-navy {
+  color: #123254 !important;
+}
+
+.btn-dkte-navy {
+  background-color: #123254;
+  color: #ffffff;
+  border: none;
+}
+
+.btn-dkte-navy:hover {
+  background-color: #1b4673;
+  color: #ffffff;
+}
+
+.btn-dkte-yellow {
+  background-color: #f8c146;
+  color: #123254;
+  font-weight: 700;
+  border: none;
+}
+
+.btn-dkte-yellow:hover {
+  background-color: #e5ae35;
+  color: #123254;
+}
+
+/* Navbar Logo & Active Link Highlight */
+.logo-img {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+  background-color: #ffffff;
+  padding: 3px;
+  border: 2px solid #f8c146;
+}
+
+.navbar-dark .navbar-nav .nav-link.active {
+  color: #f8c146 !important;
+  font-weight: 700;
+  border-bottom: 2px solid #f8c146;
+}
+
+/* Home Hero Section */
+.hero-section {
+  background: linear-gradient(rgba(18, 50, 84, 0.68), rgba(18, 50, 84, 0.68)),
+              url('dkte.jpg') center/cover no-repeat;
+  min-height: 420px;
+}
+
+/* Inner Page Header Banner (About, Courses, Admission, Contact) */
+.page-banner {
+  background: linear-gradient(rgba(18, 50, 84, 0.88), rgba(18, 50, 84, 0.88)),
+              url('dkte.jpg') center/cover no-repeat;
+  padding: 3rem 0;
+}
+
+/* Cards with Gold Accent & Hover Lift */
+.dkte-card {
+  border-bottom: 3px solid #f8c146 !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dkte-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Push footer to bottom on short pages */
+footer {
+  margin-top: auto;
+}

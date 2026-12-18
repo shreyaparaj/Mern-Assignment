@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register | DKTE Society's Textile & Engineering Institute</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://jsdelivr.net" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <!-- Custom DKTE CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header & Multi-Page Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dkte-navy sticky-top py-2 shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+        <img src="logo.png" alt="DKTE Logo" class="rounded-circle logo-img" />
+        <div>
+          <span class="fw-bold d-block lh-sm" style="font-size: 1.1rem;">DKTE Society's Textile &amp; Engineering Institute</span>
+          <small class="d-block" style="font-size: 0.72rem; color: #dce6f1;">
+            Empowering Careers Through Engineering &amp; Innovation
+          </small>
+        </div>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="admission.html">Admission</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-outline-light btn-sm px-3" href="login.html">Login</a>
+          </li>
+          <li class="nav-item">
+            <a class="btn btn-dkte-yellow btn-sm px-3" href="register.html">Register</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Centered Registration Card -->
+  <section class="py-5 my-auto">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+          <div class="card border-0 shadow-sm p-4 p-md-5 rounded-3 dkte-card">
+            <div class="text-center mb-4">
+              <img src="logo.png" alt="DKTE Logo" class="rounded-circle logo-img mb-2" style="width: 60px; height: 60px;" />
+              <h4 class="fw-bold text-dkte-navy mb-1">Student Registration</h4>
+              <p class="text-muted small mb-0">Create your account for DKTE Admissions &amp; Academic Portal</p>
+            </div>
+
+            <form id="registerForm">
+              <div class="row g-3 mb-3">
+                <div class="col-sm-6">
+                  <label for="regName" class="form-label fw-bold small text-dkte-navy">Full Name</label>
+                  <input type="text" class="form-control" id="regName" placeholder="Enter full name" required />
+                </div>
+                <div class="col-sm-6">
+                  <label for="regPhone" class="form-label fw-bold small text-dkte-navy">Mobile Number</label>
+                  <input type="tel" class="form-control" id="regPhone" placeholder="Enter mobile number" required />
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label for="regEmail" class="form-label fw-bold small text-dkte-navy">Email Address</label>
+                <input type="email" class="form-control" id="regEmail" placeholder="Enter email address" required />
+              </div>
+
+              <div class="mb-3">
+                <label for="regBranch" class="form-label fw-bold small text-dkte-navy">Department / Program</label>
+                <select class="form-select" id="regBranch" required>
+                  <option value="">-- Select Department --</option>
+                  <option value="CSE">Computer Science &amp; Engineering</option>
+                  <option value="Textile">Textile Technology</option>
+                  <option value="Mechanical">Mechanical Engineering</option>
+                  <option value="ENTC">Electronics &amp; Telecommunication</option>
+                  <option value="AIDS">AI &amp; Data Science</option>
+                  <option value="MBA">MBA / M.Tech</option>
+                </select>
+              </div>
+
+              <div class="row g-3 mb-4">
+                <div class="col-sm-6">
+                  <label for="regPassword" class="form-label fw-bold small text-dkte-navy">Create Password</label>
+                  <input type="password" class="form-control" id="regPassword" placeholder="Create password" required />
+                </div>
+                <div class="col-sm-6">
+                  <label for="regConfirm" class="form-label fw-bold small text-dkte-navy">Confirm Password</label>
+                  <input type="password" class="form-control" id="regConfirm" placeholder="Re-enter password" required />
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-dkte-navy w-100 py-2 fw-bold">Create Account</button>
+
+              <div class="alert alert-danger mt-3 mb-0 text-center small" id="regError" style="display: none;">
+                Passwords do not match. Please try again.
+              </div>
+              <div class="alert alert-success mt-3 mb-0 text-center small" id="regSuccess" style="display: none;">
+                Registration successful! You can now <a href="login.html" class="fw-bold">Login here</a>.
+              </div>
+            </form>
+
+            <hr class="my-4" />
+
+            <p class="text-center small text-muted mb-0">
+              Already have an account?
+              <a href="login.html" class="fw-bold text-dkte-navy text-decoration-none">Login here</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dkte-navy text-white text-center pt-5 pb-3">
+    <div class="container">
+      <h5 class="fw-bold mb-2">DKTE Society's Textile &amp; Engineering Institute</h5>
+      <p class="small mb-1" style="color: #dce6f1;">Address: Rajwada, Ichalkaranji, Maharashtra, India</p>
+      <p class="small mb-1" style="color: #dce6f1;">Email: info@dktes.com</p>
+      <p class="small mb-4" style="color: #dce6f1;">Phone: +91 230 242 1300</p>
+
+      <hr class="border-light opacity-25" />
+
+      <p class="small mb-0 pt-2" style="color: #b8c7d9;">
+        &copy; 2026 DKTE Society's Textile &amp; Engineering Institute. All Rights Reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://jsdelivr.net" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  <script>
+    document.getElementById('registerForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const pass = document.getElementById('regPassword').value;
+      const confirm = document.getElementById('regConfirm').value;
+      const err = document.getElementById('regError');
+      const ok = document.getElementById('regSuccess');
+
+      if (pass !== confirm) {
+        err.style.display = 'block';
+        ok.style.display = 'none';
+      } else {
+        err.style.display = 'none';
+        ok.style.display = 'block';
+        this.reset();
+      }
+    });
+  </script>
+</body>
+</html>
